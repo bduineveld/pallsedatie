@@ -82,7 +82,7 @@ export function App() {
       id: "privacy" as const,
       heading: "Privacy",
       body:
-        "Patiëntgegevens die je invult blijven in je browser en worden niet naar de server gestuurd. Er is geen serveropslag van patiëntinformatie. Alleen als je dat zelf kiest, worden profielgegevens zoals zorgverlener/instelling/apotheek lokaal op dit apparaat bewaard en kun je die in Instellingen weer wissen."
+        "Patiëntgegevens die je invult blijven in je browser en worden niet naar de server gestuurd. Er is geen serveropslag van patiëntinformatie. Alleen als je dat zelf kiest, worden profielgegevens zoals zorgverlener/instelling/apotheek lokaal op dit apparaat bewaard en kun je die in Instellingen weer wissen. We tellen wel hoe vaak deze site wordt bezocht, met een teller op onze eigen server. Die gebruikt geen cookies en ziet niet wat je invult: alleen de bezochte pagina, het soort apparaat en de browser, de taal, je globale locatie (land en plaats) en via welke site je komt. De teller bewaart je IP-adres niet."
     },
     {
       id: "bronnen" as const,

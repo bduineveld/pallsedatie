@@ -4,6 +4,7 @@
 - Deze applicatie draait volledig client-side in de browser.
 - Er is geen backend, geen database en geen serveropslag van patiëntgegevens.
 - Er worden geen analytics of externe API-calls gebruikt voor patiëntdata of doseringslogica.
+- Paginabezoek wordt geteld met Umami op eigen server, zonder cookies (`/telling/`, zie `index.html`). Ingevulde gegevens, zoekparameters en hashes gaan niet mee.
 
 ## Technologie
 - TypeScript + React + Vite.

@@ -15,6 +15,24 @@
     <link rel="icon" type="image/svg+xml" href="/pallsedatie-logo-simple.svg" />
     <meta name="theme-color" content="#ffffff" />
     <title>Pallsedatie.nl - uitvoeringsverzoek generator</title>
+    <!-- Bezoekersteller (Umami op eigen server, zonder cookies). /telling/ gaat via de proxy naar stats.madebybart.nl;
+         daardoor blijft de CSP op 'self'. Verstuurt alleen paginabezoek, nooit ingevulde gegevens. -->
+    <script
+      defer
+      src="/telling/script.js"
+      data-website-id="51bc70f0-f57a-4938-9911-a13359f25473"
+      data-domains="pallsedatie.nl,www.pallsedatie.nl"
+      data-exclude-search="true"
+      data-exclude-hash="true"
+    ></script>
+    <script
+      defer
+      src="/telling/script.js"
+      data-website-id="6967cde8-cc1a-4bcd-a0f9-d60c3506d3cc"
+      data-domains="uitvoeringsverzoek.nl,www.uitvoeringsverzoek.nl"
+      data-exclude-search="true"
+      data-exclude-hash="true"
+    ></script>
   </head>
   <body>
     <div id="root"></div>
